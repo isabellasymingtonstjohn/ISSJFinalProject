@@ -1,0 +1,126 @@
+---
+title: "Isabella's Final Project"
+author: "Isabella Symington - St. John"
+date: today
+format: 
+  html:
+    theme: sketchy
+    toc: true
+    number-sections: true
+    case-fold: show
+editor: visual  
+---
+# Land Crab Project
+
+As one of my Professional Science Master deliverables I am collecting distribution, demographic, and genetic samples of Blue Land Crabs *(Cardisoma guanhumi)* from each island in the U.S. Virgin Islands. All 21 site locations can be viewed in Figure 1.
+
+![](SiteMaps/LargeSiteMap.jpg){fig-algn="center" width=100% .lightbox}
+
+Figure 1. Land crab collection locations across all three U.S. Virgin Islands within NOAA C-CAP Mangrove Habitat. 
+
+
+
+# Site Maps
+
+View each collection site separated by island below! 
+
+::::: panel-tabset
+## St. Thomas
+
+::: panel-tabset
+### Compass Point
+
+![](SiteMaps/STTSiteSpecificMap_Compass Point.jpg){fig-algn="center" width=100% .lightbox}
+
+
+### Magens Bay
+
+![](SiteMaps/STTSiteSpecificMap_Magens Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Mandahl Bay
+
+![](SiteMaps/STTSiteSpecificMap_Mandahl Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Perseverance Bay
+![](SiteMaps/STTSiteSpecificMap_Perseverance Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### STEER Basin
+
+![](SiteMaps/STTSiteSpecificMap_STEER Basin.jpg){fig-algn="center" width=100% .lightbox}
+
+### STEER Fringe
+
+![](SiteMaps/STTSiteSpecificMap_STEER Fringe.jpg){fig-algn="center" width=100% .lightbox}
+
+### Vessup Bay
+![](SiteMaps/STTSiteSpecificMap_Vessup Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+:::
+
+## St. John
+
+::: panel-tabset
+### Annaberg East
+
+![](SiteMaps/STJSiteSpecificMap_Annaberg East.jpg){fig-algn="center" width=100% .lightbox}
+
+### Annaberg West
+
+![](SiteMaps/STJSiteSpecificMap_Annaberg West.jpg){fig-algn="center" width=100% .lightbox}
+
+### Francis Bay
+
+![](SiteMaps/STJSiteSpecificMap_Francis Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Lameshur Bay
+
+![](SiteMaps/STJSiteSpecificMap_Lameshur Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Mary Creek
+
+![](SiteMaps/STJSiteSpecificMap_Mary Creek.jpg){fig-algn="center" width=100% .lightbox}
+
+### Princess Bay
+
+![](SiteMaps/STJSiteSpecificMap_Princess Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Reef Bay
+![](SiteMaps/STJSiteSpecificMap_Reef Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Turner Bay
+
+![](SiteMaps/STJSiteSpecificMap_Turner Bay.jpg){fig-algn="center" width=100% .lightbox}
+
+### Water Creek
+![](SiteMaps/STJSiteSpecificMap_Water Creek.jpg){fig-algn="center" width=100% .lightbox}
+
+
+:::
+
+
+## St. Croix
+
+:::: panel-tabset
+### Altona
+
+![](SiteMaps/Altona.jpg){fig-algn="center" width=100% .lightbox}
+
+### Great Pond
+![](SiteMaps/GP.jpg){fig-algn="center" width=100% .lightbox}
+
+
+### Krause Lagoon
+
+![](SiteMaps/KL.jpg){fig-algn="center" width=100% .lightbox}
+
+### Salt River
+
+![](SiteMaps/SR.jpg){fig-algn="center" width=100% .lightbox}
+
+### Southgate
+
+![](SiteMaps/SG.jpg){fig-algn="center" width=100% .lightbox}
+
+
+::::
+:::::
